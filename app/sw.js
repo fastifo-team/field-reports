@@ -1,6 +1,6 @@
 // Keeps the application itself on the phone, so that it opens anywhere, even without network.
 // VERSION changes with the files (a test checks it): the phones then take the new ones.
-var VERSION = '47745c932e75';
+var VERSION = 'ffd3780ef8e4';
 var FILES = [
   './', 'index.html', 'office.html', 'demo.html', 'demo.json', 'manifest.webmanifest',
   'static/base.css', 'static/app.css', 'static/archivo.woff2', 'static/icon.svg', 'static/icon-180.png',

@@ -288,7 +288,7 @@ function photoSection(report) {
     h('input', {type: 'file', accept: 'image/*', capture: 'environment', multiple: true, change: take})));
 }
 
-// 1600 pixels are enough to see a damaged hinge, and ten times lighter to send. The place where it was taken is lost too.
+// 1600 pixels are enough to see a damaged hinge, and much lighter to send. The place where it was taken is lost too.
 function lighten(file) {
   return new Promise(function (resolve, reject) {
     var image = new Image();
