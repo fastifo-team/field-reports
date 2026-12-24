@@ -1,0 +1,84 @@
+{
+  "technician": "Lucie Ferrand",
+  "visits": [
+    {
+      "id": "beaurivage",
+      "number": 4127,
+      "time": "08:30",
+      "customer": {"en": "Beaurivage Hotel", "fr": "Hôtel Beaurivage"},
+      "address": "14 quai des Tilleuls, Port-Orval",
+      "phone": "01 99 00 14 28",
+      "job": {"en": "Room 214: a wardrobe door no longer closes.", "fr": "Chambre 214 : une porte d'armoire ne ferme plus."},
+      "hint": {"en": "Ask for the key at reception.", "fr": "Demander la clé à la réception."},
+      "steps": [
+        {"id": "inspect", "text": {"en": "Door taken down, hinges checked", "fr": "Porte déposée, charnières contrôlées"}},
+        {"id": "replace", "text": {"en": "Worn hinges replaced", "fr": "Charnières usées remplacées"}},
+        {"id": "adjust", "text": {"en": "Door adjusted, opened and closed ten times", "fr": "Porte réglée, ouverte et fermée dix fois"}},
+        {"id": "clean", "text": {"en": "Room left clean", "fr": "Chambre laissée propre"}}
+      ],
+      "parts": [
+        {"id": "hinge", "text": {"en": "Soft-close hinge, 110°", "fr": "Charnière à frein, 110°"}, "planned": 2},
+        {"id": "screw", "text": {"en": "Screw 4 × 16", "fr": "Vis 4 × 16"}, "planned": 8}
+      ]
+    },
+    {
+      "id": "petit",
+      "number": 4128,
+      "time": "10:15",
+      "customer": {"en": "Petit Bakery", "fr": "Boulangerie Petit"},
+      "address": "3 place du Marché, Port-Orval",
+      "phone": "01 99 00 37 05",
+      "job": {"en": "Install the oak shelf behind the counter.", "fr": "Poser l'étagère en chêne derrière le comptoir."},
+      "hint": {"en": "Closed to customers until 11:30.", "fr": "Fermé aux clients jusqu'à 11 h 30."},
+      "steps": [
+        {"id": "wall", "text": {"en": "Wall checked: no pipe, no cable", "fr": "Mur contrôlé : ni tuyau, ni câble"}},
+        {"id": "fix", "text": {"en": "Brackets fixed and level", "fr": "Consoles fixées, de niveau"}},
+        {"id": "load", "text": {"en": "Shelf tested with 60 kg", "fr": "Étagère essayée avec 60 kg"}}
+      ],
+      "parts": [
+        {"id": "bracket", "text": {"en": "Steel bracket, 300 mm", "fr": "Console acier, 300 mm"}, "planned": 4},
+        {"id": "plug", "text": {"en": "Wall plug, 10 mm", "fr": "Cheville, 10 mm"}, "planned": 8}
+      ]
+    },
+    {
+      "id": "pins",
+      "number": 4129,
+      "time": "14:00",
+      "customer": {"en": "Les Pins Clinic", "fr": "Clinique des Pins"},
+      "address": "60 route de la Forêt, Valmorel",
+      "phone": "01 99 00 62 11",
+      "job": {"en": "Archive room, level −2: two sliding shelves are stuck.", "fr": "Archives, niveau −2 : deux rayonnages mobiles sont bloqués."},
+      "hint": {"en": "No network on this level.", "fr": "Pas de réseau à ce niveau."},
+      "steps": [
+        {"id": "rail", "text": {"en": "Rails cleaned and checked", "fr": "Rails nettoyés et contrôlés"}},
+        {"id": "wheel", "text": {"en": "Damaged wheels replaced", "fr": "Roulettes abîmées remplacées"}},
+        {"id": "run", "text": {"en": "Shelves moved from end to end, loaded", "fr": "Rayonnages déplacés d'un bout à l'autre, chargés"}},
+        {"id": "lock", "text": {"en": "Safety lock tested", "fr": "Verrou de sécurité essayé"}}
+      ],
+      "parts": [
+        {"id": "wheel", "text": {"en": "Wheel, 80 mm", "fr": "Roulette, 80 mm"}, "planned": 4},
+        {"id": "grease", "text": {"en": "Rail grease, tube", "fr": "Graisse pour rail, tube"}, "planned": 1}
+      ]
+    },
+    {
+      "id": "roche",
+      "number": 4130,
+      "time": "16:30",
+      "customer": {"en": "Mrs Roche", "fr": "Mme Roche"},
+      "address": "8 rue des Lavandières, Port-Orval",
+      "phone": "01 99 00 85 90",
+      "job": {"en": "Kitchen: scratched oak worktop, to sand and oil.", "fr": "Cuisine : plan de travail en chêne rayé, à poncer et huiler."},
+      "hint": {"en": "Second floor, no lift.", "fr": "Deuxième étage, sans ascenseur."},
+      "steps": [
+        {"id": "protect", "text": {"en": "Floor and appliances covered", "fr": "Sol et appareils protégés"}},
+        {"id": "sand", "text": {"en": "Worktop sanded", "fr": "Plan de travail poncé"}},
+        {"id": "oil", "text": {"en": "Two coats of oil", "fr": "Deux couches d'huile"}},
+        {"id": "advice", "text": {"en": "Care explained to the customer", "fr": "Entretien expliqué à la cliente"}}
+      ],
+      "parts": [
+        {"id": "oil", "text": {"en": "Hard oil, 0.5 l", "fr": "Huile dure, 0,5 l"}, "planned": 1},
+        {"id": "disc", "text": {"en": "Sanding disc, grit 180", "fr": "Disque abrasif, grain 180"}, "planned": 6}
+      ]
+    }
+  ]
+}
