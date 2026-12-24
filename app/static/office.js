@@ -6,8 +6,8 @@ var pictures = {}; // addresses of the photos kept by the browser
 
 function fetchOffice() {
   if (alone) return readBrowser();
-  return fetch('api/office').then(function (answer) {
-    if (answer.status !== 404) return checked(answer).json();
+  return ask('api/office').then(function (answer) { return answer.json(); }, function (error) {
+    if (error.status !== 404) throw error;
     alone = true;
     return readBrowser();
   });

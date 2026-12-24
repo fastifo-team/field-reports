@@ -48,7 +48,7 @@ Then open http://127.0.0.1:8000/demo.html.
 
 We would take the visits from your schedule, put the fields of your own form, and send the customer a copy.
 
-Left out here: signing in, and one list of visits per technician. iPhones do not let a web application send while it is closed: there, the reports leave as soon as it is opened again. The waiting and the sending are tested with a simulated phone and network. A trial on the phones your team really carries would be the first step of a project.
+Left out here: signing in, and one list of visits per technician. iPhones do not let a web application send while it is closed: there, the reports leave as soon as it is opened again. The whole journey, with the photo, the signature, the network that goes and the one that comes back, has been played in Chrome, Edge, Firefox and the engine of Safari. A trial on the phones your team really carries would be the first step of a project.
 
 ## Inside
 
@@ -63,7 +63,7 @@ Plain JavaScript in the phone, Python with its standard library only on the serv
 | [server.py](server.py) | Receives, checks and keeps the reports, in SQLite |
 | [web.py](web.py) | The small base shared by our demonstrations |
 
-`python3 -m unittest` runs the 20 tests of the server and of the files, `node --test tests/queue.test.js` the 10 tests of the queue.
+`python3 -m unittest` runs the 21 tests of the server and of the files, `node --test tests/queue.test.js` the 11 tests of the queue.
 
 ## Contact
 

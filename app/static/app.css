@@ -141,6 +141,8 @@ iframe { display: block; width: 100%; height: 780px; border: 1px solid var(--lin
   .tries, .sides { grid-template-columns: 1fr; }
   .sides { gap: 12px; }
   .sides .phone iframe, .sides .office iframe { display: none; }
+  .sides h2 a { display: grid; place-content: center; min-height: 58px; border: 1.5px solid var(--line-strong); border-radius: 10px; background: #fff; text-decoration: none; }
+  .sides .phone a { border-color: var(--pen); background: var(--pen); color: #fff; }
 }
 @media (max-width: 860px) {
   .office #screen { grid-template-columns: 1fr; }

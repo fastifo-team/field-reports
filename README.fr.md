@@ -48,7 +48,7 @@ Ouvrez ensuite http://127.0.0.1:8000/demo.html.
 
 Nous prendrions les visites dans votre planning, avec les champs de votre propre fiche, et le client recevrait sa copie.
 
-Ce qui manque ici : la connexion, et une liste de visites par technicien. Les iPhone ne laissent pas une application web envoyer quand elle est fermée : les rapports y partent dès qu'on la rouvre. L'attente et l'envoi sont testés avec un téléphone et un réseau simulés. Un essai sur les téléphones que votre équipe a vraiment en main serait la première étape d'un projet.
+Ce qui manque ici : la connexion, et une liste de visites par technicien. Les iPhone ne laissent pas une application web envoyer quand elle est fermée : les rapports y partent dès qu'on la rouvre. Tout le parcours, avec la photo, la signature, le réseau qui se coupe et celui qui revient, a été joué dans Chrome, Edge, Firefox et le moteur de Safari. Un essai sur les téléphones que votre équipe a vraiment en main serait la première étape d'un projet.
 
 ## À l'intérieur
 
@@ -63,7 +63,7 @@ Du JavaScript simple dans le téléphone, du Python avec sa seule bibliothèque 
 | [server.py](server.py) | Reçoit, contrôle et garde les rapports, dans SQLite |
 | [web.py](web.py) | La petite base commune à nos démonstrations |
 
-`python3 -m unittest` lance les 20 tests du serveur et des fichiers, `node --test tests/queue.test.js` les 10 tests de la file d'attente.
+`python3 -m unittest` lance les 21 tests du serveur et des fichiers, `node --test tests/queue.test.js` les 11 tests de la file d'attente.
 
 ## Contact
 

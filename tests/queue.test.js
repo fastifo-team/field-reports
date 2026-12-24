@@ -141,3 +141,12 @@ test('a week later the phone is freed, except of what has not left', () => {
     assert.deepEqual(Object.keys(phone.boxes.photos), ['p2', 'p3']);
   });
 });
+
+test('an old answer kept by the browser never passes for the office', () => {
+  const asked = [];
+  const network = (address, options) => { asked.push([address, options.method, options.cache]); return Promise.resolve({ok: true}); };
+  const phone = new Function('fetch', source + '\nreturn {ask: ask, sendToServer: sendToServer};')(network);
+  return phone.ask('api/day').then(() => phone.sendToServer('api/reports/a', '{}')).then(() => {
+    assert.deepEqual(asked, [['api/day', undefined, 'no-store'], ['api/reports/a', 'PUT', 'no-store']]);
+  });
+});

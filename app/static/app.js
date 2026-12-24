@@ -11,7 +11,7 @@ var asked = false; // the office has been asked for the visits at least once
 var visits = []; // those of the day, after those of earlier days that have not left this phone
 var reports = {}; // by visit
 var cut = false; // the demonstration can pretend that there is no network
-var reachable = true; // the last exchange with the office succeeded
+var reachable = navigator.onLine !== false; // the last exchange with the office succeeded
 
 // ---------------------------------------------------------------- exchanges with the office
 
@@ -47,8 +47,8 @@ function sendToBrowser(address, content) {
 
 function fetchDay() {
   return reach(function () {
-    return fetch('api/day').then(function (answer) {
-      if (answer.status !== 404) return checked(answer).json();
+    return ask('api/day').then(function (answer) { return answer.json(); }, function (error) {
+      if (error.status !== 404) throw error;
       return fetch('demo.json').then(function (file) { return file.json(); }).then(planToday);
     });
   });
@@ -373,7 +373,8 @@ function doneScreen(visit, report) {
 
 dress(t('app'));
 document.getElementById('network').append(icon('cloud'), t('offline'));
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+// Where the browser refuses, the application works all the same, but it only opens with a network.
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function () {});
 
 // What the phone knows is shown at once. The office is asked afterwards.
 store.get('days', 'last').then(function (kept) {

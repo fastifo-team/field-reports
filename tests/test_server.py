@@ -53,6 +53,9 @@ class Arrivals(Office):
         self.now += timedelta(days=1)
         self.assertTrue(self.ask("/api/day")["visits"][0]["id"].startswith("2026-12-24"))
 
+    def test_an_answer_is_never_kept_by_the_browser(self):
+        self.assertEqual([self.phone.get(address).headers.get("Cache-Control") for address in ("/api/day", "/api/office")], ["no-store"] * 2)
+
     def test_the_day_is_the_one_of_the_office_not_of_greenwich(self):
         self.now = datetime(2026, 12, 24, 0, 30, tzinfo=ZONE)
         self.assertEqual(self.ask("/api/day")["day"], "2026-12-24")

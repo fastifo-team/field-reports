@@ -11,16 +11,21 @@ function checked(answer) {
   throw error;
 }
 
-function sendToServer(address, content) {
+// Never an answer kept by the browser: it would pass for a sign of life of the office.
+function ask(address, options) {
   var stopper = new AbortController();
   var timer = setTimeout(function () { stopper.abort(); }, LATE);
-  return fetch(address, {method: 'PUT', body: content, signal: stopper.signal}).then(function (answer) {
+  return fetch(address, Object.assign({cache: 'no-store', signal: stopper.signal}, options)).then(function (answer) {
     clearTimeout(timer);
     return checked(answer);
   }, function (error) {
     clearTimeout(timer);
     throw error;
   });
+}
+
+function sendToServer(address, content) {
+  return ask(address, {method: 'PUT', body: content});
 }
 
 // What the office needs. The rest (state, photos already sent…) only concerns the phone.
